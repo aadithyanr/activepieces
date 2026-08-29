@@ -1,5 +1,5 @@
 {
-  "name": "@contextdev/piece-context-dev",
+  "name": "activepieces-piece-context-dev",
   "version": "0.0.1",
   "description": "Context.dev web search, scraping, extraction, crawling, and brand intelligence for Activepieces.",
   "keywords": [

@@ -1,4 +1,4 @@
-# Context.dev piece (`@contextdev/piece-context-dev`)
+# Context.dev piece (`activepieces-piece-context-dev`)
 
 Live web data and brand intelligence for Activepieces workflows.
 
@@ -25,7 +25,7 @@ to flattened fields and also offer the complete raw API response.
 ## Development
 
 ```bash
-npx turbo run build --filter=@contextdev/piece-context-dev
-npx turbo run lint --filter=@contextdev/piece-context-dev
-npx turbo run test --filter=@contextdev/piece-context-dev
+npx turbo run build --filter=activepieces-piece-context-dev
+npx turbo run lint --filter=activepieces-piece-context-dev
+npx turbo run test --filter=activepieces-piece-context-dev
 ```
