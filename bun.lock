@@ -2190,7 +2190,7 @@
       },
     },
     "packages/pieces/community/context-dev": {
-      "name": "@activepieces/piece-context-dev",
+      "name": "@contextdev/piece-context-dev",
       "version": "0.0.1",
       "dependencies": {
         "@activepieces/core-piece-types": "workspace:*",
@@ -11390,8 +11390,6 @@
 
     "@activepieces/piece-contentful": ["@activepieces/piece-contentful@workspace:packages/pieces/community/contentful"],
 
-    "@activepieces/piece-context-dev": ["@activepieces/piece-context-dev@workspace:packages/pieces/community/context-dev"],
-
     "@activepieces/piece-contextual-ai": ["@activepieces/piece-contextual-ai@workspace:packages/pieces/community/contextual-ai"],
 
     "@activepieces/piece-contiguity": ["@activepieces/piece-contiguity@workspace:packages/pieces/community/contiguity"],
@@ -13011,6 +13009,8 @@
     "@commitlint/types": ["@commitlint/types@17.8.1", "", { "dependencies": { "chalk": "^4.1.0" } }, "sha512-PXDQXkAmiMEG162Bqdh9ChML/GJZo6vU+7F03ALKDK8zYc6SuAr47LjG7hGYRqUOz+WK0dU7bQ0xzuqFMdxzeQ=="],
 
     "@contentful/rich-text-types": ["@contentful/rich-text-types@16.8.5", "", {}, "sha512-q18RJuJCOuYveGiCIjE5xLCQc5lZ3L2Qgxrlg/H2YEobDFqdtmklazRi1XwEWaK3tMg6yVXBzKKkQfLB4qW14A=="],
+
+    "@contextdev/piece-context-dev": ["@contextdev/piece-context-dev@workspace:packages/pieces/community/context-dev"],
 
     "@couchbase/couchbase-darwin-arm64-napi": ["@couchbase/couchbase-darwin-arm64-napi@4.7.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-GSojqk4zMc39RmrKdjM5N9ovFr8kkzhBTsf70EV+I/iSEjks4woUiKwMi9pm7rgV+nx94rb+WnPLAwwUD22hxQ=="],
 

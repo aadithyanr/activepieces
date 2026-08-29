@@ -1,12 +1,11 @@
-# Context.dev piece (`@activepieces/piece-context-dev`)
+# Context.dev piece (`@contextdev/piece-context-dev`)
 
 Live web data and brand intelligence for Activepieces workflows.
 
 ## Connection setup
 
-Create or copy an API key from the [Context.dev dashboard](https://www.context.dev/dashboard), then
-paste it into the piece connection. Validation calls the monitor-limits endpoint, which does not use
-credits.
+Create an API key from [Context.dev](https://context.dev), then paste it into the piece connection.
+Validation calls the monitor-limits endpoint, which does not use credits.
 
 ## Actions
 
@@ -26,7 +25,7 @@ to flattened fields and also offer the complete raw API response.
 ## Development
 
 ```bash
-npx turbo run build --filter=@activepieces/piece-context-dev
-npx turbo run lint --filter=@activepieces/piece-context-dev
-npx turbo run test --filter=@activepieces/piece-context-dev
+npx turbo run build --filter=@contextdev/piece-context-dev
+npx turbo run lint --filter=@contextdev/piece-context-dev
+npx turbo run test --filter=@contextdev/piece-context-dev
 ```

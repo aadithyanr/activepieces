@@ -1,6 +1,22 @@
 {
-  "name": "@activepieces/piece-context-dev",
+  "name": "@contextdev/piece-context-dev",
   "version": "0.0.1",
+  "description": "Context.dev web search, scraping, extraction, crawling, and brand intelligence for Activepieces.",
+  "keywords": [
+    "activepieces",
+    "context-dev",
+    "web-search",
+    "web-scraping",
+    "structured-data"
+  ],
+  "homepage": "https://docs.context.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aadithyanr/activepieces.git",
+    "directory": "packages/pieces/community/context-dev"
+  },
+  "license": "MIT",
+  "author": "Context.dev",
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
   "scripts": {
